@@ -45,3 +45,8 @@ On the competition page, click "Submit Predictions" and upload outputs/submissio
 ## Next improvements
 Add FamilySize (SibSp + Parch + 1), extract Title from Name, then compare with a random forest.
 Change one thing at a time and check the cross-validation score.
+
+## Results
+Kaggle public score: 0.76555
+
+![Survival rate by sex](outputs/survival_by_sex.png)
